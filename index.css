@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scrapbook Collage Design System - Pastel & Magical */
+
+@layer base {
+  :root {
+    /* Pastel Color Palette */
+    --pastel-pink: 340 100% 95%;
+    --pastel-lavender: 260 100% 95%;
+    --pastel-blue: 200 100% 95%;
+    --pastel-yellow: 50 100% 95%;
+    --pastel-mint: 140 100% 95%;
+    --pastel-peach: 20 100% 95%;
+    
+    /* Deeper Pastels for accents */
+    --soft-pink: 340 70% 85%;
+    --soft-lavender: 260 70% 85%;
+    --soft-blue: 200 70% 85%;
+    --soft-yellow: 50 70% 85%;
+    --soft-mint: 140 70% 85%;
+    --soft-peach: 20 70% 85%;
+    
+    /* Text and Neutrals */
+    --scrapbook-text: 300 20% 25%;
+    --scrapbook-light-text: 300 10% 45%;
+    --scrapbook-white: 0 0% 98%;
+    --scrapbook-shadow: 300 30% 80%;
+    
+    /* Magical gradients */
+    --gradient-dreamy: linear-gradient(135deg, hsl(var(--pastel-pink)), hsl(var(--pastel-lavender)), hsl(var(--pastel-blue)));
+    --gradient-sunset: linear-gradient(45deg, hsl(var(--pastel-yellow)), hsl(var(--pastel-peach)), hsl(var(--soft-pink)));
+    --gradient-rainbow: linear-gradient(90deg, hsl(var(--pastel-pink)), hsl(var(--pastel-yellow)), hsl(var(--pastel-mint)), hsl(var(--pastel-blue)), hsl(var(--pastel-lavender)));
+    
+    /* Shadows and glows */
+    --shadow-soft: 0 8px 32px hsl(var(--scrapbook-shadow) / 0.3);
+    --shadow-glow: 0 0 20px hsl(var(--soft-pink) / 0.5);
+    --shadow-magical: 0 0 40px hsl(var(--soft-lavender) / 0.4);
+    
+    /* Standard theme compatibility */
+    --background: var(--scrapbook-white);
+    --foreground: var(--scrapbook-text);
+    --card: var(--pastel-pink);
+    --card-foreground: var(--scrapbook-text);
+    --primary: var(--soft-pink);
+    --primary-foreground: var(--scrapbook-text);
+    --secondary: var(--soft-lavender);
+    --secondary-foreground: var(--scrapbook-text);
+    --muted: var(--pastel-blue);
+    --muted-foreground: var(--scrapbook-light-text);
+    --accent: var(--soft-yellow);
+    --accent-foreground: var(--scrapbook-text);
+    --border: var(--soft-mint);
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-[hsl(var(--pastel-pink))] via-[hsl(var(--pastel-lavender))] to-[hsl(var(--pastel-blue))];
+    font-family: 'Comic Neue', 'Segoe UI', system-ui, sans-serif;
+    color: hsl(var(--scrapbook-text));
+    overflow-x: hidden;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
